@@ -456,3 +456,6 @@ fastlane/test_output
 # https://github.com/johnno1962/injectionforxcode
 
 iOSInjectionProject/
+
+# Nix shell local .NET SDK (for Android workload)
+.dotnet/
